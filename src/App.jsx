@@ -31,11 +31,11 @@ const query = new QueryClient();
 
  const router = createBrowserRouter([{
    path:'', element:<Layout/> , children:[
-   {index:true , element:<ProtectedRoute><Home/></ProtectedRoute>},
-   {path:'brands', element:<ProtectedRoute><Brands/></ProtectedRoute>}, 
+   {index:true , element:<Home/>},
+   {path:'brands', element:<Brands/>}, 
    {path:'cart', element:<ProtectedRoute><Cart/></ProtectedRoute>},
-   {path:'products', element:<ProtectedRoute><Products/></ProtectedRoute>},
-   {path:'categories', element:<ProtectedRoute><Categories/></ProtectedRoute>},
+   {path:'products', element:<Products/>},
+   {path:'categories', element:<Categories/>},
    {path:'payment', element:<ProtectedRoute><Payment/></ProtectedRoute>},
    {path:'allorders', element:<ProtectedRoute><Orders/></ProtectedRoute>},
    {path:'recoveremail', element:<RecoverEmail/>},
